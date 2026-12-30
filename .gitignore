@@ -1,0 +1,11 @@
+# Made by NetBeans on each build
+/build/
+/dist/
+# Settings for your own computer
+/nbproject/private/
+# Photos uploaded while testing on your own computer (may show personal details)
+/web/licenses/
+/web/receipts/
+/web/inspection_photos/
+# Never put passwords on GitHub
+.env

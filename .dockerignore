@@ -1,0 +1,9 @@
+.git
+build
+dist
+nbproject
+web/licenses
+web/receipts
+web/inspection_photos
+.env
+database
