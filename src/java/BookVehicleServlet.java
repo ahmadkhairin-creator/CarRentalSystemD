@@ -51,7 +51,7 @@ public class BookVehicleServlet extends HttpServlet {
                     vehicle[3] = vRs.getString("plateNo");
                     vehicle[4] = String.valueOf(vRs.getInt("noSeat"));
                     vehicle[5] = String.valueOf(vRs.getInt("mileage"));
-                    vehicle[6] = String.valueOf(vRs.getDouble("dailyRate"));
+                    vehicle[6] = String.format("%.2f", vRs.getDouble("dailyRate"));
                     vehicle[7] = vRs.getString("maintenanceStatus");
                     vehicle[8] = vRs.getString("imageName") != null ? vRs.getString("imageName") : "";
                 }
