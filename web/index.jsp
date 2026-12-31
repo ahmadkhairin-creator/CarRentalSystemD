@@ -163,7 +163,7 @@
                         Mileage: <%= v[5] %> km
                     </div>
                     <div class="card-price">
-                        RM <%= v[7] %> <span>/ day</span>
+                        RM <%= v[10] %> <span>/ day</span>
                     </div>
                     <a href="BookVehicleServlet?id=<%= v[0] %>" class="btn-book">Book Now</a>
                 </div>
