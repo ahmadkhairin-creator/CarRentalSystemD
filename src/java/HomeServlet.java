@@ -69,7 +69,7 @@ public class HomeServlet extends HttpServlet {
                     v[4] = String.valueOf(rs.getInt("noSeat"));
                     v[5] = String.valueOf(rs.getInt("mileage"));
                     v[6] = rs.getString("maintenanceStatus");
-                    v[7] = String.valueOf(rs.getDouble("dailyRate"));
+                    v[7] = String.format("%.2f", rs.getDouble("dailyRate"));
                     availableVehicles.add(v);
                 }
             }
