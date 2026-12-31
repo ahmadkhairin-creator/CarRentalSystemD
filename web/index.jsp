@@ -108,7 +108,7 @@
     </div>
 
     <div class="hero">
-        <h1>Drive Your Dream Vehicle Today</h1>
+        <h1>Drive Your Dream Car Now!</h1>
         <p>Browse our available vehicles and book instantly.</p>
     </div>
 
